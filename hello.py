@@ -1,1 +1,1 @@
-Local change
+print("Hello, World!")
